@@ -1,1 +1,1 @@
-Welcome to the MyDailyHadith wiki!
+Welcome to the MyDailyReminder wiki!
